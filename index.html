@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大字版藥物與回診提醒月曆</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header id="topbar">
+  <h1>💊 吃藥與回診提醒</h1>
+  <button id="modeBtn" type="button" class="btn">🔧 志工設定</button>
+</header>
+<main id="main" tabindex="-1">
+  <div id="elderView"></div>
+  <div id="volView" hidden></div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <h2 id="dlgTitle"></h2>
+  <p id="dlgMsg"></p>
+  <div class="row">
+    <button type="button" id="dlgNo" class="btn">取消</button>
+    <button type="button" id="dlgYes" class="btn primary">確定</button>
+  </div>
+</dialog>
+<section id="printArea" aria-hidden="true"></section>
+<noscript><p>此工具需要開啟 JavaScript 才能使用。</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
